@@ -1,0 +1,19 @@
+{
+  "id": "demo-nes",
+  "name": "NES Emulator",
+  "version": "1.0.0",
+  "build": 1,
+  "category": "game",
+  "type": "game",
+  "summary": "Play iNES ROMs in OneSim",
+  "description": "OneSim NES emulator frontend. Add your own iNES ROM to the app data folder.",
+  "whats_new": "Initial OneSim x86-64 port",
+  "publisher": {"id": "onestore", "name": "OneStar"},
+  "size": 0,
+  "min_sdk": "1.0.0",
+  "arch": ["x86_64"],
+  "permissions": [],
+  "created": 1796550000,
+  "updated": 1796550000,
+  "assets": {"icon": "icon.bin"}
+}

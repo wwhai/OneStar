@@ -1,0 +1,13 @@
+menu "OneStar runtime example"
+    config ONESTAR_DEMO_APP_ID
+        string "Preinstalled application ID"
+        default "demo-hello"
+    config ONESTAR_DEMO_WIDTH
+        int "Virtual display width"
+        range 1 2047
+        default 320
+    config ONESTAR_DEMO_HEIGHT
+        int "Virtual display height"
+        range 1 2047
+        default 240
+endmenu

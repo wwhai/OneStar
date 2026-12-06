@@ -1,0 +1,17 @@
+{
+  "id": "demo-host-api",
+  "name": "Host API Demo",
+  "version": "1.0.0",
+  "build": 1,
+  "category": "demo",
+  "type": "app",
+  "summary": "Runtime host API demonstration",
+  "description": "Exercise host module and input callbacks.",
+  "publisher": {"id": "onestore", "name": "OneStar"},
+  "size": 0,
+  "min_sdk": "1.0.0",
+  "arch": ["xtensa", "riscv32", "x86_64"],
+  "permissions": [],
+  "created": 1735689600,
+  "updated": 1735689600
+}

@@ -1,0 +1,13 @@
+menu "OneStar runtime API example"
+    config ONESTAR_API_APP_ID
+        string "Preinstalled application ID"
+        default "demo-host-api"
+    config ONESTAR_API_WIDTH
+        int "Virtual display width"
+        range 1 2047
+        default 320
+    config ONESTAR_API_HEIGHT
+        int "Virtual display height"
+        range 1 2047
+        default 240
+endmenu

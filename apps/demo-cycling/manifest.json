@@ -1,0 +1,19 @@
+{
+  "id": "demo-cycling",
+  "name": "Cycling Computer",
+  "version": "1.0.0",
+  "build": 1,
+  "category": "demo",
+  "type": "app",
+  "summary": "Static cycling dashboard",
+  "description": "640×480 自行车码表界面展示。速度、里程和时间均为固定演示数据，不读取传感器。",
+  "whats_new": "Initial visual demo",
+  "publisher": {"id": "onestore", "name": "OneStar"},
+  "size": 0,
+  "min_sdk": "1.0.0",
+  "arch": ["xtensa", "riscv32", "x86_64"],
+  "permissions": [],
+  "created": 1796029200,
+  "updated": 1796029200,
+  "assets": {"icon": "icon.bin"}
+}
